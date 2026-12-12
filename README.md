@@ -1,6 +1,6 @@
 👋 Hey, I'm Beytula, a developer from Burgas, Bulgaria 🇧🇬
 
-Mostly TypeScript and web apps, plus whatever personal tools I end up needing. By day I work on cloud software and firmware for broadcast equipment. Most of my workflow lately leans heavily on AI coding agents, which lets me pick whatever stack fits the problem instead of sticking to one language.
+Mostly TypeScript and web apps, plus whatever personal tools I end up needing. By day I work on cloud software and firmware for broadcast equipment. I build AI-first and pick whatever stack fits the problem best.
 
 ### Products
 - **[Dishboard](https://dishboard.eu)**: digital menus for restaurants in Bulgaria, with real paying venues.
