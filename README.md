@@ -1,16 +1,12 @@
-### Beytula Smail
+👋 Hey, I'm Beytula, a developer from Burgas, Bulgaria 🇧🇬
 
-Full-stack product engineer based in Bulgaria (EU). I primarily work in **TypeScript** — building cloud SaaS, hardware-connected systems, and personal software — and pragmatically pick whatever language or runtime best fits the problem.
+Mostly TypeScript and web apps, plus whatever personal tools I end up needing. By day I work on cloud software and firmware for broadcast equipment. Most of my workflow lately leans heavily on AI coding agents, which lets me pick whatever stack fits the problem instead of sticking to one language.
 
----
+### Products
+- **[Dishboard](https://dishboard.eu)**: digital menus for restaurants in Bulgaria, with real paying venues.
+- **[Floorboard](https://floorboard.beytula-smail.workers.dev)**: local-first floor-planning app I built for myself, with a custom canvas editor and cloud sync.
 
-#### Products
-
-- **Dishboard** *(Private)* — Multi-tenant digital menu SaaS for restaurants. Built with Next.js, Convex, i18n, and Playwright/Vitest.
-- **Floorboard** *(Private)* — Local-first floor-planning app with a custom editor kernel, offline IndexedDB storage, Cloudflare Workers sync, and Capacitor iOS build. Built with TanStack Start and React 19.
-
-#### Open-Source Tools
-
-- **[knacks](https://github.com/BeytulaS/knacks)** *(Go)* — Terminal UI and CLI for managing AI agent skills (`SKILL.md`) across Claude Code, Cursor, and Codex.
-- **[wavelet](https://github.com/BeytulaS/wavelet)** *(Rust)* — Terminal YouTube Music and internet radio player with background daemon, PipeWire spectrum, and MPRIS.
-- **[legato](https://github.com/BeytulaS/legato)** *(Rust)* — Native GPU-rendered YouTube Music client for Linux & macOS built with Rune, `mpv`, and `yt-dlp`.
+### Random stuff
+- **[knacks](https://github.com/BeytulaS/knacks)**: TUI/CLI for managing agent skills across Claude Code, Cursor, and Codex (Go).
+- **[wavelet](https://github.com/BeytulaS/wavelet)**: terminal YouTube Music and internet radio player with a background daemon (Rust).
+- **[legato](https://github.com/BeytulaS/legato)**: native YouTube Music desktop client built with Rune, `mpv`, and `yt-dlp` (Rust).
